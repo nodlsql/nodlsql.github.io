@@ -31,7 +31,7 @@ String literals are enclosed in single quotes in query syntax:
 SELECT * FROM dev WHERE idtag = 'joe';
 ```
 
-In query results, string scalar values and JSON objects are returned without surrounding quotes:
+In query results, string literal values and JSON objects are returned without surrounding quotes:
 ```sql
 SELECT vibe, title.level, title FROM job WHERE vibe <> 'so so';
 ```
