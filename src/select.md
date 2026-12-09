@@ -57,10 +57,10 @@ The following comparison operators are supported:
 |`IN`, `NOT IN` | Scalar value included/not included in value list | `WHERE i NOT IN(1, 3, 5)` |
 |`IS NULL`, `IS NOT NULL` | Field doesn't/does exist. To distinguish from `i = null` comparison against JSON value `null` | `WHERE i IS NULL` |
 |`LIKE`, `NOT LIKE` | Field matches/doesn't match a pattern where `%` represents zero, one or multiple characters, `_` represents a single character | `WHERE a LIKE 'ther%'` | 
-|`REGEXP`, `NOT REGEXP` | Field matches/doesn't match a [regular expression pattern](https://en.wikipedia.org/wiki/Regular_expression) pattern | `WHERE a REGEXP '^ther.*$'` | 
+|`REGEXP`, `NOT REGEXP` | Field matches/doesn't match a [regular expression pattern](https://en.wikipedia.org/wiki/Regular_expression) | `WHERE a REGEXP '^ther.*$'` | 
 
 
-The arithmetic operators `+`, `-`, `*`, `/` are supported for addition, subtraction, multiplication and division. Parentheses can be used to override standard operator precedence.
+The arithmetic operators `+`, `-`, `*`, `/` are supported for addition, subtraction, multiplication and division. Parentheses can be used to override the default operator precedence.
 
 ## Projection
 
